@@ -1,0 +1,10 @@
+body {
+    background: linear-gradient(to bottom right, #9e0cca, #000000);
+    min-height: 100vh;
+    margin: 0;
+
+    animation: pulse 4s infinite alternate;
+}
+
+@keyframes pulse {0% {filter: brightness(0.8);}
+100% {filter: brightness(1.0);}}

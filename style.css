@@ -8,3 +8,38 @@ body {
 
 @keyframes pulse {0% {filter: brightness(0.8);}
 100% {filter: brightness(1.0);}}
+
+.gojo {
+    animation: flutuar 3s ease-in-out infinite alternate;
+
+}
+@keyframes flutuar {
+    from {
+        transform: translate(0px);
+    }
+    to {
+        transform: translate(40px);
+    }
+}
+.container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.gojo {
+    width: px;
+    position: absolute;
+    top: -150px;
+    left: 50%;
+    transform: translate(-50%);
+    animation: cair 3s ease-in infinite;
+}
+@keyframes cair {
+    0%{
+        top: -150px;
+    }
+    100% {
+        top: 100vh;
+    }
+}
